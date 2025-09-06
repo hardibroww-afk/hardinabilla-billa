@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy 20th Birthday, Nabilla Azzahra 🎂</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎉 Selamat Ulang Tahun ke-20th, Nabilla Azzahra! 🥰 🎉</h1>
+      <p class="tagline">Ciee wis kepala dua nihh 🤣💌</p>
+      <p>Hai cantikk, maaf yah kalo aku punya salah 🙏🏻</p>
+      <p>Walaupun kamu ga ngucapin aku pas bulan kemarin ultah 😌🥲</p>
+      <p>Tapi aku yakin sih kamu ga lupa, mungkin sibuk wkwk</p>
+      <p>Cantikku, istriku dari masa depan hehe 😅</p>
+      <p>Semangat yahh, doa terbaiku untukmu selalu 💌</p>
+      <p>I love you more and forever 💌</p>
+      <p>Semoga panjang umur, sehat selalu, semua impianmu tercapai 🎂💖✨</p>
+      <p>Aamiin 🤲🏻</p>
+      <p>dari Hardi 💌</p>
+    </header>
+
+    <section class="controls">
+      <button id="btnPlay" onclick="toggleMusic()">▶️ Putar Musik</button>
+      <button onclick="startRunner()">🏃 Main Game Kejar Nabilla</button>
+      <button onclick="startQuiz()">🧩 Tebak-Tebakan</button>
+    </section>
+
+    <section id="game-wrapper" class="hidden">
+      <canvas id="runner" width="720" height="320"></canvas>
+      <div class="hud">
+        <span id="score">Skor: 0</span>
+        <span id="distance">Jarak ke Nabilla: 100%</span>
+      </div>
+      <p class="hint">Tekan <b>Spasi</b> atau <b>Tap</b> untuk lompat. Hindari rintangan! 💖</p>
+      <div id="status"></div>
+    </section>
+
+    <section id="quiz-wrapper" class="hidden">
+      <h2>🧩 Tebak-Tebakan Spesial</h2>
+      <div id="quiz"></div>
+    </section>
+
+    <footer>
+      <p>“Jika kita dipisahkan oleh jarak, mungkin akan disatukan oleh akad.” — Hardi</p>
+    </footer>
+  </div>
+
+  <audio id="bgm" src="lagu.mp3" preload="auto" loop></audio>
+
+  <script src="script.js"></script>
+  <script src="game-runner.js"></script>
+  <script src="quiz.js"></script>
+</body>
+</html>
